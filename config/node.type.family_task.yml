@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies: {  }
+name: 'Family task'
+type: family_task
+description: 'A chore or a job for one or more of the family, with the day it is due.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

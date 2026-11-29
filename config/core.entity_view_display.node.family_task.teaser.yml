@@ -1,0 +1,69 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.family_task.field_category
+    - field.field.node.family_task.field_done
+    - field.field.node.family_task.field_due_date
+    - field.field.node.family_task.field_family_members
+    - field.field.node.family_task.field_repeat
+    - node.type.family_task
+  module:
+    - datetime
+    - options
+    - user
+id: node.family_task.teaser
+targetEntityType: node
+bundle: family_task
+mode: teaser
+content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
+  field_category:
+    type: entity_reference_label
+    label: inline
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_done:
+    type: boolean
+    label: inline
+    settings:
+      format: custom
+      format_custom_false: 'To do'
+      format_custom_true: Done
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_due_date:
+    type: datetime_custom
+    label: inline
+    settings:
+      timezone_override: ''
+      date_format: 'j F Y'
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_family_members:
+    type: entity_reference_label
+    label: inline
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_repeat:
+    type: list_default
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden:
+  links: true

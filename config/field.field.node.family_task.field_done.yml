@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_done
+    - node.type.family_task
+id: node.family_task.field_done
+field_name: field_done
+entity_type: node
+bundle: family_task
+label: Done
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: Done
+  off_label: 'To do'
+field_type: boolean

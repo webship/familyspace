@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5bdbd461-8e97-4a32-8278-1b83b173d47e
+  bundle: family_task
+  default_langcode: en
+  depends:
+    88ab81d6-0cc9-4afd-89ce-03068178fe8b: taxonomy_term
+    a978572f-1753-4020-a589-f5c5eea95f11: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Buy fruit and vegetables'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /buy-fruit-and-vegetables
+      langcode: en
+  field_category:
+    -
+      entity: 88ab81d6-0cc9-4afd-89ce-03068178fe8b
+  field_done:
+    -
+      value: false
+  field_due_date:
+    -
+      value: '2027-01-09'
+  field_family_members:
+    -
+      entity: a978572f-1753-4020-a589-f5c5eea95f11
+  field_repeat:
+    -
+      value: weekly

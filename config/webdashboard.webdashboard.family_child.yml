@@ -1,0 +1,58 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - display_builder.profile.default
+  module:
+    - ui_patterns
+id: family_child
+admin_label: Child
+category: 'Family Space'
+frontend: false
+weight: -5
+profile: default
+sources:
+  -
+    node_id: family_child_layout
+    source_id: component
+    source:
+      component:
+        component_id: 'webdashboard:dashboard_two_one'
+        props:
+          reverse:
+            source_id: checkbox
+            source:
+              value: false
+        slots:
+          one:
+            sources:
+              -
+                node_id: family_child_welcome
+                source_id: block
+                source:
+                  plugin_id: 'webdashboard_item:welcome'
+                  'webdashboard_item:welcome':
+                    label: ''
+                    label_display: '0'
+          two:
+            sources: {  }
+          three:
+            sources:
+              -
+                node_id: family_child_family_tasks_embed_mine
+                source_id: block
+                source:
+                  plugin_id: 'webdashboard_item:view_embed'
+                  'webdashboard_item:view_embed':
+                    label: 'My tasks'
+                    label_display: visible
+                    view: 'family_tasks:embed_mine'
+              -
+                node_id: family_child_family_events_embed_1
+                source_id: block
+                source:
+                  plugin_id: 'webdashboard_item:view_embed'
+                  'webdashboard_item:view_embed':
+                    label: 'Coming up'
+                    label_display: visible
+                    view: 'family_events:embed_1'

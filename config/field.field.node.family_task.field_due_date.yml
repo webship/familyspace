@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_due_date
+    - node.type.family_task
+  module:
+    - datetime
+id: node.family_task.field_due_date
+field_name: field_due_date
+entity_type: node
+bundle: family_task
+label: Due
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

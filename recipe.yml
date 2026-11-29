@@ -1,0 +1,122 @@
+name: 'Family Space'
+description: 'A private home on the web for a family: a profile for each person, the tasks and events of the week, and an avatar that knows each of you, helps the children with homework at home, and keeps notes the parents review.'
+type: Site
+recipes:
+  - drupal_cms_site_template_base
+  # Webpage: the Webpage content type for the space's public and simple
+  # pages, built with Display Builder, and a contact form.
+  - modules/contrib/webpage/recipes/default
+# Every module whose configuration an action below changes is listed: recipe
+# validation does not count modules that come in as dependencies.
+install:
+  - block
+  - datetime
+  - image
+  - node
+  - options
+  - system
+  - taxonomy
+  - text
+  - user
+  - views
+  - avatar
+  - ai
+  - ai_assistant_api
+  - ai_chatbot
+  - ai_avatar
+  - avatar_space
+  # The dashboards, built with Display Builder.
+  - display_builder
+  - webdashboard
+  - toolbar
+config:
+  strict: false
+  import:
+    # Optional config of modules a recipe installs is not created: the
+    # Display Builder profile the dashboards are built with.
+    display_builder:
+      - display_builder.profile.default
+  actions:
+    # The administration theme, Gin, is the theme of the whole space: the
+    # family's pages and the forms parents use look the same.
+    system.theme:
+      simpleConfigUpdate:
+        default: gin
+    # The Family Space logo and colors (Avatar Space), and the toolbar at the
+    # top: the left of the page is the avatar's chat.
+    gin.settings:
+      brandSpace: family
+      simpleConfigUpdate:
+        classic_toolbar: horizontal
+    avatar_space.settings:
+      simpleConfigUpdate:
+        top_toolbar: true
+    system.site:
+      simpleConfigUpdate:
+        # The front page is the dashboard of the person who is logged in.
+        page.front: /admin/webdashboard
+        # The family's pages are private: people who are not signed in are
+        # asked to sign in.
+        page.403: /user/login
+    # Drupal CMS puts every new content type under the editorial workflow,
+    # where it starts as a draft. A family's members, tasks and events are
+    # published as they are saved: the site starts with Page alone in the
+    # workflow. Family Space is a site template, for a new site.
+    workflows.workflow.basic_editorial:
+      setProperties:
+        type_settings.entity_types.node:
+          - page
+    # Drupal CMS's content editors have a dashboard too. Administrators see
+    # every dashboard, theirs first.
+    ?user.role.content_editor:
+      grantPermissions:
+        - 'can view family_content_editor webdashboard'
+    # Everyone logs in to use the space, its avatar and its AI: after
+    # logging in, people land on the dashboard of their role.
+    webdashboard.settings:
+      simpleConfigUpdate:
+        redirect_after_login: true
+    user.role.anonymous:
+      setProperties:
+        permissions:
+          - 'use klaro'
+    user.role.parent:
+      createIfNotExists:
+        id: parent
+        label: Parent
+      grantPermissions:
+        # Pages of the space, built with Display Builder (Webpage).
+        - 'create webpage content'
+        - 'edit any webpage content'
+        - 'delete any webpage content'
+        # Its dashboard, where its people land after they log in.
+        - 'can view family_parent webdashboard'
+        - 'access content'
+        - 'access content overview'
+        - 'create family_member content'
+        - 'edit any family_member content'
+        - 'delete any family_member content'
+        - 'create family_task content'
+        - 'edit any family_task content'
+        - 'delete any family_task content'
+        - 'create family_event content'
+        - 'edit any family_event content'
+        - 'delete any family_event content'
+        - 'talk to avatars'
+        - 'use avatar cameras'
+        - 'manage avatar memories'
+        # The avatar's chat is the Drupal AI chatbot.
+        - 'access deepchat api'
+        # The toolbar at the top leads parents to the family's content.
+        - 'access toolbar'
+    user.role.child:
+      createIfNotExists:
+        id: child
+        label: Child
+      grantPermissions:
+        # Its dashboard, where its people land after they log in.
+        - 'can view family_child webdashboard'
+        - 'access content'
+        - 'talk to avatars'
+        - 'use avatar cameras'
+        - 'access deepchat api'

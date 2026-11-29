@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5f16d967-afe4-4b41-933b-9a348f491eec
+  bundle: family_member
+  default_langcode: en
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: Mia
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /mia
+      langcode: en
+  field_about:
+    -
+      value: '<p>In year 2. Loves animals, stories and building with blocks. She is learning to tell the time.</p>'
+      format: content_format
+  field_birth_date:
+    -
+      value: '2019-11-08'
+  field_relation:
+    -
+      value: daughter

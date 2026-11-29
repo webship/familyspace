@@ -5,4 +5,106 @@ A private home on the web for a family: a profile for each person, the tasks and
 A Drupal CMS site template of the Avatar Space family: Family, School,
 University, Company and Organization Space.
 
-The site template is on its way: see the issue queue.
+## What it gives you
+
+- **Family members**: relation, birth date (the avatar works out ages), photo, "about", and the account of those who sign in.
+- **Tasks**: chores and jobs for one or more of the family, due dates, repeats, done or to do.
+- **Events**: what is coming up, and who goes.
+- **Categories** (a vocabulary) for tasks and events: Chores, Homework, Health, Shopping, Outings and Celebrations.
+- **Pages** (the Webpage content type) for anything else the space wants to say, built with Display Builder, and a contact form.
+- Tabs: **Dashboard** (the front page), **Family**, **Tasks**, **Events**.
+- **Example content** to start from: a family of five (Daniel, Sofia, Leo, Mia and Grandma Rose), their tasks for the week and the year's events. Edit them, or delete them and add your own.
+
+## Roles
+
+- **Parent**: adds and edits the family, the tasks and the events, reviews the avatar's notes, and gets the toolbar.
+- **Child**: sees the family's pages and talks to the Family helper.
+
+## Dashboards
+
+Each role has its dashboard, built with [Web Dashboard](https://www.drupal.org/project/webdashboard), [Webpage](https://www.drupal.org/project/webpage)
+and Display Builder. The front page is the dashboard of the person who is logged in, and people land on
+it after they log in. Each list shows the most pressing items first, with a date, a person or a status, and a link to all of them. Change a dashboard in *Structure > Web Dashboards*.
+
+- **Administrator**: The space at a glance, what they may add, a welcome card, Quick tasks.
+- **Content editor**: The space at a glance, a welcome card, what they may add.
+- **Parent**: To do, Coming up, a welcome card, what they may add.
+- **Child**: My tasks, Coming up, a welcome card.
+
+## Privacy
+
+The space is private: people who are not signed in are asked to sign in. Everyone logs in to use the space, its
+avatar and its AI: the chat is shown only to people who are logged in.
+
+## Install
+
+With the Drupal CMS installer: choose **Family Space** among the site templates.
+Or with Drush, on a Drupal CMS codebase. Until its modules have stable releases, the
+template comes from its development release, and Drupal CMS takes development
+releases (`prefer-stable` keeps the rest stable):
+
+```bash
+composer config minimum-stability dev
+composer require drupal/familyspace:1.0.x-dev
+drush site:install drupal_cms_installer installer_site_template_form.add_ons=familyspace
+```
+
+The site opens in Gin, front and back, in the family's colors and logo, with
+the toolbar at the top and the Family helper's chat docked on the left of every
+page (on a phone, in the page).
+
+## The Family helper
+
+The Family helper is the face, voice and eyes of the Drupal AI chatbot (DeepChat
+with the Avatar chat processor of [AI Avatar](https://www.drupal.org/project/ai_avatar)).
+Its mind is the site's default Drupal AI chat model: choose a provider and a
+model in *Configuration » AI » AI Settings* (or pick one on the avatar's page
+at *Structure » Avatars*). It talks to children as a children's helper: it explains homework, asks questions and gives hints, and never does the homework for them.
+
+- It speaks its answers with a browser voice, listens when the person holds
+  the microphone button, and can see through a camera only when the person
+  turns it on and presses *Look*; nothing is recorded.
+- Its chat is a panel docked on the left: things to ask first, the
+  categories as topics, quick replies (Yes, No, Tell me more), and a menu to
+  start a new chat or show the panel wide, floating or hidden. The starters,
+  replies and topics are the chat block's *Conversation* settings.
+- It can fly over the page and point at a menu link or a heading it talks
+  about.
+- It keeps short notes about the people it knows; they wait for review at
+  *Content » Avatar memories* before it uses them, and they expire.
+
+## AI providers
+
+The guide's chat needs one chat provider of Drupal AI. The template brings
+these with Composer, and installs none of them, so pick one under
+*Extend* (or `drush en <module>`), add its key under *Configuration > System >
+Keys*, and choose its models under *Configuration > AI > AI Default Settings*:
+
+- amazee.io (`ai_provider_amazeeio`), the Drupal CMS default
+- Anthropic (`ai_provider_anthropic`)
+- OpenAI (`ai_provider_openai`)
+- Google Gemini (`gemini_provider`)
+- Grok from xAI (`grok`)
+- A command line tool on the server, such as Claude Code, Codex or Gemini CLI
+  (`ai_provider_cli`), for a local or private site
+
+## Requirements
+
+Drupal CMS 2 (Drupal 11.4 or 12), [Drupal AI](https://www.drupal.org/project/ai),
+[Avatar](https://www.drupal.org/project/avatar), [AI Avatar](https://www.drupal.org/project/ai_avatar),
+[Avatar Space](https://www.drupal.org/project/avatar_space), [Web Dashboard](https://www.drupal.org/project/webdashboard)
+and [Display Builder](https://www.drupal.org/project/display_builder).
+
+## Tests
+
+The webship-js suite in `tests/` checks that people log in to use the space,
+that each role lands on its dashboard, and that the chat answers (with the Echo
+test model of Drupal AI, from `tests/recipes/familyspace_test`). The CI pipeline builds
+a fresh Drupal CMS with this template and runs it; to run it on a local site,
+create an account for each role, set their passwords in the environment (see
+`cucumber.js`), then:
+
+```bash
+yarn install
+LAUNCH_URL=https://example.ddev.site yarn test
+```

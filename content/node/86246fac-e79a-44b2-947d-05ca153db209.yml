@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 86246fac-e79a-44b2-947d-05ca153db209
+  bundle: family_task
+  default_langcode: en
+  depends:
+    e5acb63a-0fdb-441a-98be-1520dda608cd: taxonomy_term
+    f3c44d78-914c-4189-9c32-f347f13ff338: node
+    5f16d967-afe4-4b41-933b-9a348f491eec: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Water the plants'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /water-plants-0
+      langcode: en
+  field_category:
+    -
+      entity: e5acb63a-0fdb-441a-98be-1520dda608cd
+  field_done:
+    -
+      value: false
+  field_due_date:
+    -
+      value: '2027-01-07'
+  field_family_members:
+    -
+      entity: f3c44d78-914c-4189-9c32-f347f13ff338
+    -
+      entity: 5f16d967-afe4-4b41-933b-9a348f491eec
+  field_repeat:
+    -
+      value: weekly

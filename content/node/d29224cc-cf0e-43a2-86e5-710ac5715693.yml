@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d29224cc-cf0e-43a2-86e5-710ac5715693
+  bundle: family_task
+  default_langcode: en
+  depends:
+    3a3e05b7-abf4-4edb-a41b-4e85e52de620: taxonomy_term
+    78374e15-723d-4bc8-b218-cefb8600c4d6: node
+    5f16d967-afe4-4b41-933b-9a348f491eec: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Read for twenty minutes'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /read-twenty-minutes
+      langcode: en
+  field_category:
+    -
+      entity: 3a3e05b7-abf4-4edb-a41b-4e85e52de620
+  field_done:
+    -
+      value: false
+  field_due_date:
+    -
+      value: '2027-01-04'
+  field_family_members:
+    -
+      entity: 78374e15-723d-4bc8-b218-cefb8600c4d6
+    -
+      entity: 5f16d967-afe4-4b41-933b-9a348f491eec
+  field_repeat:
+    -
+      value: daily

@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a71dc91e-b264-4b18-86f4-3981d5deb11f
+  bundle: family_event
+  default_langcode: en
+  depends:
+    a978572f-1753-4020-a589-f5c5eea95f11: node
+    f3c44d78-914c-4189-9c32-f347f13ff338: node
+    78374e15-723d-4bc8-b218-cefb8600c4d6: node
+    5f16d967-afe4-4b41-933b-9a348f491eec: node
+    d49ce717-fa7d-4b9d-837f-34d955c2ebde: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Visit Grandma Rose'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /visit-grandma-rose
+      langcode: en
+  field_event_date:
+    -
+      value: '2027-01-23T13:00:00'
+  field_family_members:
+    -
+      entity: a978572f-1753-4020-a589-f5c5eea95f11
+    -
+      entity: f3c44d78-914c-4189-9c32-f347f13ff338
+    -
+      entity: 78374e15-723d-4bc8-b218-cefb8600c4d6
+    -
+      entity: 5f16d967-afe4-4b41-933b-9a348f491eec
+  field_category:
+    -
+      entity: d49ce717-fa7d-4b9d-837f-34d955c2ebde

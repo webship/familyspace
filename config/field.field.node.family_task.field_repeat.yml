@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_repeat
+    - node.type.family_task
+  module:
+    - options
+id: node.family_task.field_repeat
+field_name: field_repeat
+entity_type: node
+bundle: family_task
+label: Repeats
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a978572f-1753-4020-a589-f5c5eea95f11
+  bundle: family_member
+  default_langcode: en
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: Daniel
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /daniel
+      langcode: en
+  field_about:
+    -
+      value: "<p>A nurse who cooks on Sundays and coaches the children's football team. He likes short, clear answers.</p>"
+      format: content_format
+  field_birth_date:
+    -
+      value: '1985-04-12'
+  field_relation:
+    -
+      value: father

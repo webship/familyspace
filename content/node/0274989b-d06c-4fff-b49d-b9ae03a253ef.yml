@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0274989b-d06c-4fff-b49d-b9ae03a253ef
+  bundle: family_event
+  default_langcode: en
+  depends:
+    78374e15-723d-4bc8-b218-cefb8600c4d6: node
+    a978572f-1753-4020-a589-f5c5eea95f11: node
+    d49ce717-fa7d-4b9d-837f-34d955c2ebde: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Football match'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /football-match
+      langcode: en
+  field_event_date:
+    -
+      value: '2027-03-13T09:00:00'
+  field_family_members:
+    -
+      entity: 78374e15-723d-4bc8-b218-cefb8600c4d6
+    -
+      entity: a978572f-1753-4020-a589-f5c5eea95f11
+  field_category:
+    -
+      entity: d49ce717-fa7d-4b9d-837f-34d955c2ebde

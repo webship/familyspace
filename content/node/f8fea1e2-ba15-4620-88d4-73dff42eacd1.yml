@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f8fea1e2-ba15-4620-88d4-73dff42eacd1
+  bundle: family_event
+  default_langcode: en
+  depends:
+    78374e15-723d-4bc8-b218-cefb8600c4d6: node
+    5f16d967-afe4-4b41-933b-9a348f491eec: node
+    7064deac-3177-4806-ab0c-d1445bad46b5: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Dentist check-up'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /dentist-check
+      langcode: en
+  field_event_date:
+    -
+      value: '2027-02-10T08:30:00'
+  field_family_members:
+    -
+      entity: 78374e15-723d-4bc8-b218-cefb8600c4d6
+    -
+      entity: 5f16d967-afe4-4b41-933b-9a348f491eec
+  field_category:
+    -
+      entity: 7064deac-3177-4806-ab0c-d1445bad46b5

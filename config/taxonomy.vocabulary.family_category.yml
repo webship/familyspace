@@ -1,0 +1,8 @@
+langcode: en
+status: true
+dependencies: {  }
+name: Categories
+vid: family_category
+description: 'What a task or an event is about. The family helper offers them as topics to talk about.'
+weight: 0
+new_revision: false

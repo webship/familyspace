@@ -1,0 +1,56 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: bb4d91b5-13a0-4eca-8a77-bcc31ea2f138
+  bundle: family_event
+  default_langcode: en
+  depends:
+    a978572f-1753-4020-a589-f5c5eea95f11: node
+    f3c44d78-914c-4189-9c32-f347f13ff338: node
+    78374e15-723d-4bc8-b218-cefb8600c4d6: node
+    5f16d967-afe4-4b41-933b-9a348f491eec: node
+    5e103ca5-ce0e-470f-b501-e8331322145b: node
+    e766c3aa-7029-4fe3-a13f-18b076609299: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: "Mia's birthday party"
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /mias-birthday-party
+      langcode: en
+  field_event_date:
+    -
+      value: '2027-11-08T14:00:00'
+  field_family_members:
+    -
+      entity: a978572f-1753-4020-a589-f5c5eea95f11
+    -
+      entity: f3c44d78-914c-4189-9c32-f347f13ff338
+    -
+      entity: 78374e15-723d-4bc8-b218-cefb8600c4d6
+    -
+      entity: 5f16d967-afe4-4b41-933b-9a348f491eec
+    -
+      entity: 5e103ca5-ce0e-470f-b501-e8331322145b
+  field_category:
+    -
+      entity: e766c3aa-7029-4fe3-a13f-18b076609299

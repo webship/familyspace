@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a7a58bc2-3bc0-47c5-8e50-4254559453bb
+  bundle: family_task
+  default_langcode: en
+  depends:
+    e5acb63a-0fdb-441a-98be-1520dda608cd: taxonomy_term
+    78374e15-723d-4bc8-b218-cefb8600c4d6: node
+    5f16d967-afe4-4b41-933b-9a348f491eec: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Tidy the bedroom'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /tidy-bedroom
+      langcode: en
+  field_category:
+    -
+      entity: e5acb63a-0fdb-441a-98be-1520dda608cd
+  field_done:
+    -
+      value: false
+  field_due_date:
+    -
+      value: '2027-01-10'
+  field_family_members:
+    -
+      entity: 78374e15-723d-4bc8-b218-cefb8600c4d6
+    -
+      entity: 5f16d967-afe4-4b41-933b-9a348f491eec
+  field_repeat:
+    -
+      value: weekly

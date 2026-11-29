@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_relation
+    - node.type.family_member
+  module:
+    - options
+id: node.family_member.field_relation
+field_name: field_relation
+entity_type: node
+bundle: family_member
+label: Relation
+description: 'How they belong to the family.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

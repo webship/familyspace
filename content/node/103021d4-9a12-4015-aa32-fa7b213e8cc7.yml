@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 103021d4-9a12-4015-aa32-fa7b213e8cc7
+  bundle: family_task
+  default_langcode: en
+  depends:
+    7064deac-3177-4806-ab0c-d1445bad46b5: taxonomy_term
+    f3c44d78-914c-4189-9c32-f347f13ff338: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Book the dentist check-up'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /book-dentist-check
+      langcode: en
+  field_category:
+    -
+      entity: 7064deac-3177-4806-ab0c-d1445bad46b5
+  field_done:
+    -
+      value: false
+  field_due_date:
+    -
+      value: '2027-01-15'
+  field_family_members:
+    -
+      entity: f3c44d78-914c-4189-9c32-f347f13ff338
+  field_repeat:
+    -
+      value: once

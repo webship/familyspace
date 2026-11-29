@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0e31d6b8-7544-4fef-85cd-69b53ab68a6f
+  bundle: family_task
+  default_langcode: en
+  depends:
+    3a3e05b7-abf4-4edb-a41b-4e85e52de620: taxonomy_term
+    78374e15-723d-4bc8-b218-cefb8600c4d6: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Long division practice'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /long-division-practice
+      langcode: en
+  field_category:
+    -
+      entity: 3a3e05b7-abf4-4edb-a41b-4e85e52de620
+  field_done:
+    -
+      value: false
+  field_due_date:
+    -
+      value: '2027-01-06'
+  field_family_members:
+    -
+      entity: 78374e15-723d-4bc8-b218-cefb8600c4d6
+  field_repeat:
+    -
+      value: weekly
