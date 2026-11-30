@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 1c0f9cb3-948a-5598-b444-a22e144debca
+  default_langcode: en
+default:
+  name:
+    - value: grandma.rose
+  mail:
+    - value: grandma.rose@example.com
+  init:
+    - value: grandma.rose@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: parent

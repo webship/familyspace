@@ -73,6 +73,16 @@ at *Structure » Avatars*). It talks to children as a children's helper: it expl
 - It keeps short notes about the people it knows; they wait for review at
   *Content » Avatar memories* before it uses them, and they expire.
 
+## Demo content
+
+The template comes with a family to try it with: its members, the tasks of the week and the coming events.
+
+Test users, with no password: log in as one with `drush uli NAME`, or set a
+password first. Delete them, or block them, before the site goes live.
+
+- Children: `leo`, `mia`
+- Parents and grandparents: `daniel`, `grandma.rose`, `sofia`
+
 ## AI providers
 
 The guide's chat needs one chat provider of Drupal AI. The template brings

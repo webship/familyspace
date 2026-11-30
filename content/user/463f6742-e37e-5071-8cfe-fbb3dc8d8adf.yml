@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 463f6742-e37e-5071-8cfe-fbb3dc8d8adf
+  default_langcode: en
+default:
+  name:
+    - value: mia
+  mail:
+    - value: mia@example.com
+  init:
+    - value: mia@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: child

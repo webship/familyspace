@@ -4,39 +4,32 @@ _meta:
   uuid: f3c44d78-914c-4189-9c32-f347f13ff338
   bundle: family_member
   default_langcode: en
+  depends:
+    b82fad8e-19d1-5815-aaff-1a83b4c54385: user
 default:
   revision_uid:
-    -
-      target_id: 0
+    - target_id: 0
   status:
-    -
-      value: true
+    - value: true
   uid:
-    -
-      target_id: 0
+    - target_id: 0
   title:
-    -
-      value: Sofia
+    - value: Sofia
   promote:
-    -
-      value: false
+    - value: false
   sticky:
-    -
-      value: false
+    - value: false
   revision_translation_affected:
-    -
-      value: true
+    - value: true
   path:
-    -
-      alias: /sofia
+    - alias: /sofia
       langcode: en
   field_about:
-    -
-      value: '<p>An architect who loves gardening and board games. She keeps the family calendar.</p>'
+    - value: <p>An architect who loves gardening and board games. She keeps the family calendar.</p>
       format: content_format
   field_birth_date:
-    -
-      value: '1987-09-03'
+    - value: '1987-09-03'
   field_relation:
-    -
-      value: mother
+    - value: mother
+  field_account:
+    - entity: b82fad8e-19d1-5815-aaff-1a83b4c54385

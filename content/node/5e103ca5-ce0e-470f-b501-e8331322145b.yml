@@ -4,39 +4,32 @@ _meta:
   uuid: 5e103ca5-ce0e-470f-b501-e8331322145b
   bundle: family_member
   default_langcode: en
+  depends:
+    1c0f9cb3-948a-5598-b444-a22e144debca: user
 default:
   revision_uid:
-    -
-      target_id: 0
+    - target_id: 0
   status:
-    -
-      value: true
+    - value: true
   uid:
-    -
-      target_id: 0
+    - target_id: 0
   title:
-    -
-      value: 'Grandma Rose'
+    - value: Grandma Rose
   promote:
-    -
-      value: false
+    - value: false
   sticky:
-    -
-      value: false
+    - value: false
   revision_translation_affected:
-    -
-      value: true
+    - value: true
   path:
-    -
-      alias: /grandma-rose
+    - alias: /grandma-rose
       langcode: en
   field_about:
-    -
-      value: '<p>Lives nearby, bakes bread on Saturdays and tells the best stories.</p>'
+    - value: <p>Lives nearby, bakes bread on Saturdays and tells the best stories.</p>
       format: content_format
   field_birth_date:
-    -
-      value: '1952-02-14'
+    - value: '1952-02-14'
   field_relation:
-    -
-      value: grandmother
+    - value: grandmother
+  field_account:
+    - entity: 1c0f9cb3-948a-5598-b444-a22e144debca

@@ -1,0 +1,34 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1da45708-0066-5aa3-88ef-6597105d53d8
+  bundle: family_task
+  default_langcode: en
+  depends:
+    7064deac-3177-4806-ab0c-d1445bad46b5: taxonomy_term
+    5f16d967-afe4-4b41-933b-9a348f491eec: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Dentist check-up
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_category:
+    - entity: 7064deac-3177-4806-ab0c-d1445bad46b5
+  field_due_date:
+    - value: '2026-12-10'
+  field_repeat:
+    - value: once
+  field_done:
+    - value: false
+  field_family_members:
+    - entity: 5f16d967-afe4-4b41-933b-9a348f491eec

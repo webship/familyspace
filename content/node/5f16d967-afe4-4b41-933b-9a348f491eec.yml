@@ -4,39 +4,32 @@ _meta:
   uuid: 5f16d967-afe4-4b41-933b-9a348f491eec
   bundle: family_member
   default_langcode: en
+  depends:
+    463f6742-e37e-5071-8cfe-fbb3dc8d8adf: user
 default:
   revision_uid:
-    -
-      target_id: 0
+    - target_id: 0
   status:
-    -
-      value: true
+    - value: true
   uid:
-    -
-      target_id: 0
+    - target_id: 0
   title:
-    -
-      value: Mia
+    - value: Mia
   promote:
-    -
-      value: false
+    - value: false
   sticky:
-    -
-      value: false
+    - value: false
   revision_translation_affected:
-    -
-      value: true
+    - value: true
   path:
-    -
-      alias: /mia
+    - alias: /mia
       langcode: en
   field_about:
-    -
-      value: '<p>In year 2. Loves animals, stories and building with blocks. She is learning to tell the time.</p>'
+    - value: <p>In year 2. Loves animals, stories and building with blocks. She is learning to tell the time.</p>
       format: content_format
   field_birth_date:
-    -
-      value: '2019-11-08'
+    - value: '2019-11-08'
   field_relation:
-    -
-      value: daughter
+    - value: daughter
+  field_account:
+    - entity: 463f6742-e37e-5071-8cfe-fbb3dc8d8adf
