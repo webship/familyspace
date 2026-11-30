@@ -4,20 +4,31 @@ dependencies:
   config:
     - display_builder.profile.default
   module:
+    - avatar_space
     - ui_patterns
 id: family_parent
 admin_label: Parent
-category: 'Family Space'
+category: Family Space
 frontend: false
 weight: -10
 profile: default
 sources:
-  -
-    node_id: family_parent_layout
+  - node_id: family_parent_space_cards
+    source_id: block
+    source:
+      plugin_id: webdashboard_item:space_cards
+      webdashboard_item:space_cards:
+        label: ''
+        label_display: '0'
+        links:
+          family_event: /family/events
+          family_task: /family/tasks
+          family_member: /family
+  - node_id: family_parent_layout
     source_id: component
     source:
       component:
-        component_id: 'webdashboard:dashboard_two_one'
+        component_id: webdashboard:dashboard_two_one
         props:
           reverse:
             source_id: checkbox
@@ -26,41 +37,37 @@ sources:
         slots:
           one:
             sources:
-              -
-                node_id: family_parent_welcome
+              - node_id: family_parent_welcome
                 source_id: block
                 source:
-                  plugin_id: 'webdashboard_item:welcome'
-                  'webdashboard_item:welcome':
+                  plugin_id: webdashboard_item:welcome
+                  webdashboard_item:welcome:
                     label: ''
                     label_display: '0'
           two:
             sources:
-              -
-                node_id: family_parent_add_content_menu
+              - node_id: family_parent_add_content_menu
                 source_id: block
                 source:
-                  plugin_id: 'webdashboard_item:add_content_menu'
-                  'webdashboard_item:add_content_menu':
+                  plugin_id: webdashboard_item:add_content_menu
+                  webdashboard_item:add_content_menu:
                     label: Add
                     label_display: visible
           three:
             sources:
-              -
-                node_id: family_parent_family_tasks_embed_1
+              - node_id: family_parent_family_tasks_embed_1
                 source_id: block
                 source:
-                  plugin_id: 'webdashboard_item:view_embed'
-                  'webdashboard_item:view_embed':
-                    label: 'To do'
+                  plugin_id: webdashboard_item:view_embed
+                  webdashboard_item:view_embed:
+                    label: To do
                     label_display: visible
-                    view: 'family_tasks:embed_1'
-              -
-                node_id: family_parent_family_events_embed_1
+                    view: family_tasks:embed_1
+              - node_id: family_parent_family_events_embed_1
                 source_id: block
                 source:
-                  plugin_id: 'webdashboard_item:view_embed'
-                  'webdashboard_item:view_embed':
-                    label: 'Coming up'
+                  plugin_id: webdashboard_item:view_embed
+                  webdashboard_item:view_embed:
+                    label: Coming up
                     label_display: visible
-                    view: 'family_events:embed_1'
+                    view: family_events:embed_1
