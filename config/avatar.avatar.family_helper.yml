@@ -34,6 +34,9 @@ abilities:
   memories: true
   memory_review: true
   memory_days: 365
+  board: true
+  videos: true
+  cities: true
 people:
   bundles:
     - family_member
