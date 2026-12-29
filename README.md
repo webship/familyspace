@@ -2,7 +2,8 @@
 
 A private home on the web for a family: a profile for each person, the tasks and events of the week, and an avatar that knows each of you, helps the children with homework at home, and keeps notes the parents review.
 
-A Drupal CMS site template of the Avatar Space family: Family, School,
+A Drupal site template of the Avatar Space family, for Drupal core and the
+[Website](https://www.drupal.org/project/website) project template: Family, School,
 University, Company, Organization, Club, Clinic, Dev and Test Space.
 
 ## What it gives you
@@ -43,16 +44,36 @@ avatar and its AI: the chat is shown only to people who are logged in.
 
 ## Install
 
-With the Drupal CMS installer: choose **Family Space** among the site templates.
-Or with Drush, on a Drupal CMS codebase. Until its modules have stable releases, the
-template comes from its development release, and Drupal CMS takes development
-releases (`prefer-stable` keeps the rest stable):
+Family Space installs on Drupal core, or on the [Website](https://www.drupal.org/project/website)
+project template (`drupal/website`); it can also be chosen in the Drupal CMS
+installer. Until its
+modules have stable releases, the template comes from its development release,
+so the project takes development releases (`prefer-stable` keeps the rest
+stable).
+
+On Drupal core:
 
 ```bash
+composer create-project drupal/recommended-project my-space
+cd my-space
 composer config minimum-stability dev
-composer require drupal/familyspace:1.0.x-dev
-drush site:install drupal_cms_installer installer_site_template_form.add_ons=familyspace
+composer config prefer-stable true
+composer require drupal/familyspace:1.0.x-dev drush/drush
+vendor/bin/drush site:install ../recipes/familyspace
 ```
+
+On Website, choose **Family Space** among the site templates of the Webship
+installer, or install it from the command line:
+
+```bash
+composer create-project drupal/website my-space
+cd my-space
+composer require drupal/familyspace:1.0.x-dev
+vendor/bin/drush site:install webship installer_site_template_form.add_ons=familyspace
+```
+
+On Drupal core, the recipe path of `site:install` is relative to the Drupal
+root (`web/`).
 
 The site opens in Gin, front and back, in the family's colors and logo, with
 the toolbar at the top and the Family helper's chat docked on the left of every
@@ -95,7 +116,7 @@ these with Composer, and installs none of them, so pick one under
 *Extend* (or `drush en <module>`), add its key under *Configuration > System >
 Keys*, and choose its models under *Configuration > AI > AI Default Settings*:
 
-- amazee.io (`ai_provider_amazeeio`), the Drupal CMS default
+- amazee.io (`ai_provider_amazeeio`)
 - Anthropic (`ai_provider_anthropic`)
 - OpenAI (`ai_provider_openai`)
 - Google Gemini (`gemini_provider`)
@@ -105,7 +126,8 @@ Keys*, and choose its models under *Configuration > AI > AI Default Settings*:
 
 ## Requirements
 
-Drupal CMS 2 (Drupal 11.4 or 12), [Drupal AI](https://www.drupal.org/project/ai),
+Drupal core 11.4 or 12, or the [Website](https://www.drupal.org/project/website) project template;
+[Drupal AI](https://www.drupal.org/project/ai),
 [Avatar](https://www.drupal.org/project/avatar), [AI Avatar](https://www.drupal.org/project/ai_avatar),
 [Avatar Space](https://www.drupal.org/project/avatar_space), [Web Dashboard](https://www.drupal.org/project/webdashboard)
 and [Display Builder](https://www.drupal.org/project/display_builder).

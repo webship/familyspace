@@ -26,7 +26,7 @@ default:
       langcode: en
   field_about:
     - value: <p>An architect who loves gardening and board games. She keeps the family calendar.</p>
-      format: content_format
+      format: basic_html
   field_birth_date:
     - value: '1987-09-03'
   field_relation:

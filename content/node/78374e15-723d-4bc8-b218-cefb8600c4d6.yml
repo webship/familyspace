@@ -26,7 +26,7 @@ default:
       langcode: en
   field_about:
     - value: <p>In year 6. Loves football, space and drawing comics. He is learning long division.</p>
-      format: content_format
+      format: basic_html
   field_birth_date:
     - value: '2015-06-20'
   field_relation:

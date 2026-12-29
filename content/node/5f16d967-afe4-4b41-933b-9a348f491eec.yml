@@ -26,7 +26,7 @@ default:
       langcode: en
   field_about:
     - value: <p>In year 2. Loves animals, stories and building with blocks. She is learning to tell the time.</p>
-      format: content_format
+      format: basic_html
   field_birth_date:
     - value: '2019-11-08'
   field_relation:

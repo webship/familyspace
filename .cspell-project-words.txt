@@ -5,7 +5,6 @@ deepchat
 Druplicon
 echoai
 infobars
-klaro
 mias
 nodesource
 swiftshader

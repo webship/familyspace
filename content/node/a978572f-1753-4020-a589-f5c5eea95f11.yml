@@ -26,7 +26,7 @@ default:
       langcode: en
   field_about:
     - value: <p>A nurse who cooks on Sundays and coaches the children's football team. He likes short, clear answers.</p>
-      format: content_format
+      format: basic_html
   field_birth_date:
     - value: '1985-04-12'
   field_relation:

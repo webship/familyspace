@@ -26,7 +26,7 @@ default:
       langcode: en
   field_about:
     - value: <p>Lives nearby, bakes bread on Saturdays and tells the best stories.</p>
-      format: content_format
+      format: basic_html
   field_birth_date:
     - value: '1952-02-14'
   field_relation:
