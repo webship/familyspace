@@ -35,9 +35,10 @@ install:
   # The dashboards, built with Display Builder.
   - display_builder
   - webdashboard
-  - toolbar
-  # Gin, the theme of the whole space, and its log-in page.
-  - gin
+  # Navigation, the administration sidebar, Default Admin, the theme of the
+  # whole space, and Gin Login for its log-in page.
+  - navigation
+  - default_admin
   - gin_login
 config:
   strict: false
@@ -47,21 +48,16 @@ config:
     display_builder:
       - display_builder.profile.default
   actions:
-    # The administration theme, Gin, is the theme of the whole space: the
-    # family's pages and the forms parents use look the same.
+    # Default Admin, Drupal core's administration theme, is the theme of the
+    # whole space: the family's pages and the forms parents use look the same.
     system.theme:
       simpleConfigUpdate:
-        default: gin
-        admin: gin
-    # The Family Space logo and colors (Avatar Space), and the toolbar at the
-    # top: the left of the page is the avatar's chat.
-    gin.settings:
+        default: default_admin
+        admin: default_admin
+    # The Family Space logo and colors (Avatar Space): Default Admin in the
+    # space's colors, Navigation with its logo.
+    default_admin.settings:
       brandSpace: family
-      simpleConfigUpdate:
-        classic_toolbar: horizontal
-    avatar_space.settings:
-      simpleConfigUpdate:
-        top_toolbar: true
     system.site:
       simpleConfigUpdate:
         # The front page is the dashboard of the person who is logged in.
@@ -111,8 +107,8 @@ config:
         - 'manage avatar memories'
         # The avatar's chat is the Drupal AI chatbot.
         - 'access deepchat api'
-        # The toolbar at the top leads parents to the family's content.
-        - 'access toolbar'
+        # Navigation leads parents to the family's content.
+        - 'access navigation'
     user.role.child:
       createIfNotExists:
         id: child
